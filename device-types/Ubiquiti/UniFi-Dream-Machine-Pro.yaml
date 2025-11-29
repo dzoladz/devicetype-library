@@ -2,6 +2,7 @@
 manufacturer: Ubiquiti
 model: UniFi Dream Machine Pro
 slug: ubiquiti-unifi-dream-machine-pro
+part_number: UDM-Pro
 airflow: front-to-rear
 comments: |
   UniFi Dream Machine Pro
